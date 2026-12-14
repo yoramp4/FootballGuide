@@ -23,13 +23,13 @@
       },
       {
         title: 'אנד זון',
-        cam: { x: 14, y: 26.67, w: 44 },
+        cam: { x: 18, y: 26.67, w: 54 },
         marks: [
           { id: 'ez', type: 'rect', x: 0, y: 0, w: 10, h: 53.33, c: 'y', op: 0.18, pulse: true },
           { id: 'gl', type: 'line', x1: 10, y1: -0.5, x2: 10, y2: 53.8, c: 'y', w: 0.45 },
-          { id: 'gl-t', type: 'text', x: 10.8, y: 3.5, t: 'קו הגול', anchor: 'start', size: 1.4, c: 'y' },
-          { id: 'ez-t', type: 'text', x: 13, y: 49, t: 'הכדור עובר את הקו = טאצ\'דאון', anchor: 'start', size: 1.3 },
-          { id: 'post', type: 'post', x: 24, y: 12, s: 0.9 },
+          { id: 'gl-t', type: 'text', x: 10.8, y: 15, t: 'קו הגול', anchor: 'start', size: 1.4, c: 'y' },
+          { id: 'ez-t', type: 'text', x: 12, y: 32.5, t: 'הכדור עובר את הקו = טאצ\'דאון', anchor: 'start', size: 1.3 },
+          { id: 'post', type: 'post', x: 30, y: 22, s: 0.9 },
         ],
         l3: { k: 'איפה מבקיעים', t: 'אנד זון (End Zone)', s: 'לרוץ או לתפוס עם הכדור מעבר לקו הגול' },
         notes: {
